@@ -1,20 +1,20 @@
-<img src="https://64.media.tumblr.com/281b34829cae87c6b00ea2d643845060/b53acfa85d7b1eff-2f/s1280x1920/c208e49b01da32a120b3825f9475bf3db8cf2897.gifv">
+<img src="https://64.media.tumblr.com/8ed8ab5011ad68658a0964c1dfabf78a/330502209c107ea2-24/s640x960/9540865ba75a9ec43692eac00a025613d85083cd.gifv">
 
 𝗠𝗔𝗜𝗡 𝗜𝗡𝗙𝗢
 
-. .╭┈ ᐟᐟ☆🐇🌠 *intro* .ᐟ 
+. .╭┈ ᐟᐟ☆🥩🔥 *intro* .ᐟ 
 
-. .┇ ◟ **NAME : Mooncake / fronters name**
+. .┇ ◟ **NAME : Moon(cake) / Beef / Fronts name**
 
 . .┇ ◟ **AGE : 17**
 
 . .┇ ◟ **PRNS : It / its or ask**
 
-. .┇ ◟ **EXTRA : AUDHD , taken , C-DID sys , umm idk but AIWC**
+. .┇ ◟ **EXTRA : AUDHD (DIAGNOSED) , C-DID sys (RECOGNIZED) , Schizophrenic (HEAVILY SUSPECTED, WORKING ON GETTING CHECKED) , taken , umm idk but AIWC**
 
-. .╰ ┈ ᐟ☆🐇🌠
+. .╰ ┈ ᐟ☆🥩🔥
 
-<img src="https://64.media.tumblr.com/281b34829cae87c6b00ea2d643845060/b53acfa85d7b1eff-2f/s1280x1920/c208e49b01da32a120b3825f9475bf3db8cf2897.gifv">
+<img src="https://64.media.tumblr.com/8ed8ab5011ad68658a0964c1dfabf78a/330502209c107ea2-24/s640x960/9540865ba75a9ec43692eac00a025613d85083cd.gifv">
 
 ***𝗜𝗡𝗧𝗘𝗥𝗘𝗦𝗧𝗦***
 
@@ -38,7 +38,7 @@
 
 ┇ × **Pedophiles/Zoophiles**
 
-┇ × **Yandev, Qwel, Rox, or Gooseworx supporters**
+┇ × **Yandev, Qwel, Rox, or Gooseworx supporters (Or supporters of anybody who is weird)**
 
 ┇ × **Under 15, unless a friend of a friend**
 
@@ -46,7 +46,7 @@
 
 ╰─..★.──────────╯
 
-<img src="https://64.media.tumblr.com/281b34829cae87c6b00ea2d643845060/b53acfa85d7b1eff-2f/s1280x1920/c208e49b01da32a120b3825f9475bf3db8cf2897.gifv">
+<img src="https://64.media.tumblr.com/8ed8ab5011ad68658a0964c1dfabf78a/330502209c107ea2-24/s640x960/9540865ba75a9ec43692eac00a025613d85083cd.gifv">
 
 𝗢𝗧𝗛𝗘𝗥 𝗦𝗧𝗨𝗙𝗙
 

@@ -38,7 +38,7 @@
 
 ┇ × **Pedophiles/Zoophiles**
 
-┇ × **Yandev, Qwel, Rox, or Gooseworx supporters (Or supporters of anybody who is weird)**
+┇ × **Yandev, Qwel, Rox, or AloneTraveler supporters (Or supporters of anybody who is weird)** ((I know I have an AT pony that is for a headmate.))
 
 ┇ × **Under 15, unless a friend of a friend**
 
@@ -52,7 +52,7 @@
 
 - I don't try on my PT skins I just throw stuff together and hope it looks atleast a bit decent :sob:
 - **Main PT skins: N/A RN.**
-- **No current specific area I sit!**
+- **In the Roblox or Phighting area mainly**
 - I have really bad social anxiety, so I might be dry at first, but I'll warm up after a while!! pls lmk if u want my discord!!
 - CREDITS FOR DIVIDERS: idfk
 

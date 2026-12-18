@@ -10,7 +10,7 @@
 
 . .┇ ◟ **PRNS : It / its / none(my name(s) or ask**
 
-. .┇ ◟ **EXTRA : AUDHD (DIAGNOSED) , C-DID sys (RECOGNIZED) , Schizophrenic (HEAVILY SUSPECTED, WORKING ON GETTING CHECKED) , taken , umm idk but AIWC**
+. .┇ ◟ **EXTRA : AUDHD , C-DID sys , Schizophrenic (HEAVILY SUSPECTED) , taken , umm idk but AIWC**
 
 . .╰ ┈ ᐟ☆🥩🔥
 

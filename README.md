@@ -8,7 +8,7 @@
 
 . .┇ ◟ **AGE : 17**
 
-. .┇ ◟ **PRNS : It / its or ask**
+. .┇ ◟ **PRNS : It / its / none(my name(s) or ask**
 
 . .┇ ◟ **EXTRA : AUDHD (DIAGNOSED) , C-DID sys (RECOGNIZED) , Schizophrenic (HEAVILY SUSPECTED, WORKING ON GETTING CHECKED) , taken , umm idk but AIWC**
 

@@ -38,7 +38,7 @@
 
 ┇ × **Pedophiles/Zoophiles**
 
-┇ × **Yandev, Qwel, Rox, or AloneTraveler supporters (Or supporters of anybody who is weird)** ((I know I have an AT pony that is for a headmate.))
+┇ × **Yandev, Qwel, Rox, or AloneTraveler supporters (Or supporters of anybody who is weird)**
 
 ┇ × **Under 15, unless a friend of a friend**
 

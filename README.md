@@ -1,9 +1,3 @@
-REMAKING
-
-
-
-
-
 <img src="https://64.media.tumblr.com/8ed8ab5011ad68658a0964c1dfabf78a/330502209c107ea2-24/s640x960/9540865ba75a9ec43692eac00a025613d85083cd.gifv">
 
 𝗠𝗔𝗜𝗡 𝗜𝗡𝗙𝗢
@@ -16,7 +10,7 @@ REMAKING
 
 . .┇ ◟ **PRNS : It / its / none(my name(s) or ask**
 
-. .┇ ◟ **EXTRA : AUDHD , C-DID sys , Schizophrenic (HEAVILY SUSPECTED) , taken , umm idk but AIWC**
+. .┇ ◟ **EXTRA : AUDHD , System , Schizophrenic (HEAVILY SUSPECTED) , taken , umm idk but AIWC**
 
 . .╰ ┈ ᐟ☆🥩🔥
 

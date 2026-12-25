@@ -10,7 +10,7 @@
 
 . .┇ ◟ **PRNS : It / its / none(my name(s) or ask**
 
-. .┇ ◟ **EXTRA : AUDHD , System , Some other disorder idfk at this point bro , taken , umm idk but AIWC**
+. .┇ ◟ **EXTRA : AUDHD , System , heavily suspected schizoaffective , taken , umm idk but AIWC**
 
 . .╰ ┈ ᐟ☆🥩🔥
 

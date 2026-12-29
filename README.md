@@ -8,7 +8,7 @@
 
 . .┇ ◟ **AGE : 17**
 
-. .┇ ◟ **PRNS : It / its / none(my name(s) or ask**
+. .┇ ◟ **PRNS : It / none /  ███**
 
 . .┇ ◟ **EXTRA : AUDHD , System , heavily suspected schizoaffective , taken , umm idk but AIWC**
 

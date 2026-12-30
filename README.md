@@ -52,7 +52,7 @@
 
 - I don't try on my PT skins I just throw stuff together and hope it looks atleast a bit decent :sob:
 - **Main PT skins: N/A RN.**
-- **In the Roblox area mainly**
+- **In the Roblox area mainly or w/ friends/my partner**
 - I have really bad social anxiety, so I might be dry at first, but I'll warm up after a while!! pls lmk if u want my discord!!
 - CREDITS FOR DIVIDERS: idfk
 
